@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
   "build": 1,
-  "apk_url": "https://github.com/rokaandrola-source/3r-prime-releases/releases/download/v1.0.0-phase3/3RPRIME-1.0.0-phase3.apk",
-  "sha256": "00809fe5a2fc599d931fece3cba54cfe5971a281c992a797c94d2dd1df354b5d",
-  "notes": "3R PRIME 1.0.0 — المرحلة 3: الميزانيات ومصادر الدخل والالتزامات والأهداف. Phase 3 build: budgets, income, obligations and goals."
+  "apk_url": "https://github.com/rokaandrola-source/3r-prime-releases/releases/download/v1.0.0-phase3/2-3RPRIME-1.0.0-phase3.apk",
+  "sha256": "97af06cd9e18e2769bd3a2df286c5d6896692a4533259fa2b03afda9c12e4f2b",
+  "notes": "3R PRIME 1.0.0 — المرحلة 3: الميزانيات ومصادر الدخل والالتزامات والأهداف، وشاشة تحديثات التطبيق. Phase 3: budgets, income, obligations, goals, and the in-app updater."
 }
